@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="sde" name="sde">da5546cb83518f90bb7910c5eeaad3e3</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 09:55:09</sys_created_on>
+        <sys_id>1a5546cb83518f90bb7910c5eeaad3e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>da5546cb83518f90bb7910c5eeaad3e3</sys_name>
+        <sys_package display_value="Vyshnavi" source="525546cb83518f90bb7910c5eeaad3bb">525546cb83518f90bb7910c5eeaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vyshnavi">525546cb83518f90bb7910c5eeaad3bb</sys_scope>
+        <sys_update_name>sys_embedded_help_role_1a5546cb83518f90bb7910c5eeaad3e7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 09:55:09</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

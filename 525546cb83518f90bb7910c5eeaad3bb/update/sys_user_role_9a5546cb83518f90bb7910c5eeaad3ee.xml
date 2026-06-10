@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>manager</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>kPFo74D+zb9oOhitoKmcyvGJ0XSmVNwLthQXZtyInws=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>manager</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix/>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 09:55:09</sys_created_on>
+        <sys_id>9a5546cb83518f90bb7910c5eeaad3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>manager</sys_name>
+        <sys_package display_value="Vyshnavi" source="525546cb83518f90bb7910c5eeaad3bb">525546cb83518f90bb7910c5eeaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vyshnavi">525546cb83518f90bb7910c5eeaad3bb</sys_scope>
+        <sys_update_name>sys_user_role_9a5546cb83518f90bb7910c5eeaad3ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 09:55:09</sys_updated_on>
+    </sys_user_role>
+</record_update>
